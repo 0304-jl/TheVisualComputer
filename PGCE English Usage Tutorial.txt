@@ -1,0 +1,13 @@
+PGCE Usage Process
+1. Access the GitHub Repository
+       Open your browser and log in to the GitHub website (https://github.com). If you haven't registered an account, complete registration/login first.
+2. Locate the PGCE Project Files
+       Find the corresponding GitHub repository link in the thesis;
+       After clicking the link to enter the repository, locate PGCE.py (the core Python script file) in the file list.
+3. Obtain and Run the Script
+      Download or copy the Python file to your computer and save the corresponding images locally.
+      Locate the main function within the Python file, modify the image paths as needed, then click Run.
+
+Notes:
+ First-time users may encounter missing libraries; install any required libraries as prompted by the system.
+
